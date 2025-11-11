@@ -23,8 +23,12 @@ def view_expense():
     else:
         print(f"Name: {expenses['Name']}\nAmount: {expenses['Amount']}\nDescription: {expenses['description']}\nCategory: {expenses['Category']}\nDate added: {expenses['Date added']}")
 
+    
+
 view_expense()
 
+
+ 
     
     
 
